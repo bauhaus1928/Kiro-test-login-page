@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录页面</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <h1>欢迎登录</h1>
+            <form id="loginForm">
+                <div class="input-group">
+                    <input type="text" id="username" placeholder="用户名" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="密码" required>
+                </div>
+                <div class="captcha-container">
+                    <div class="captcha-display" id="captchaDisplay"></div>
+                    <button type="button" class="refresh-btn" id="refreshCaptcha" title="刷新验证码">⟳</button>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="captchaInput" placeholder="请输入验证码" required maxlength="6">
+                </div>
+                <button type="submit" class="login-btn">登录</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
